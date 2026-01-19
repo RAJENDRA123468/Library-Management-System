@@ -1,0 +1,56 @@
+﻿
+@{
+    ViewBag.Title = "notes";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+
+<div class="container">
+    @*   <div class="heading">Add and manage Batches</div>*@
+    <div class="row fs-3 pt-1 m-3">
+        <center>Manage<b class="txt-color2">&nbsp;notes</b></center>
+    </div>
+</div>
+<div class="row ">
+    <div class="col-md-4">
+        <div class="form-container">
+            <h4 class="mb-4">Add Notes</h4>
+            <form method="post" action="/admin/savenotes" enctype="multipart/form-data">
+                <div class="mb-3">
+                    <label for="batchName" class="form-label">Titles of notes</label>
+                    <input type="text" class="form-control" name="txt_title" id="batchName" placeholder="Enter title" required />
+                </div>
+                <div class="mb-3">
+                    <label for="batchName" class="form-label">Description of notes : </label>
+                    <textarea type="text" class="form-control" name="txt_desc" id="batchName" placeholder="description" required></textarea>
+                </div>
+                <div class="mb-3">
+                    <label for="batchName" class="form-label">Select Batch</label>
+                    <select name="ddl_batch" required class="form-control mb-3 shadow bg-body-tertiary border-0">
+                        <option value="">Select Batch</option>
+                        @if (ViewBag.table1.Rows.Count > 0)
+                        {
+                            foreach (var row in ViewBag.table1.Rows)
+                            {
+                                <option value="@row[0]">@row[1]</option>
+                            }
+                        }
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label for="batchName" class="form-label">uploaded By </label>
+                    <input type="text" class="form-control" name="txt_teacher" id="batchName" placeholder="Enter title" required />
+                </div>
+                <div class="mb-3">
+                    <label for="batchName" class="form-label">Select notes</label>
+                    <input type="file" class="form-control" name="file_notes" id="batchName" placeholder="Enter title" required />
+                </div>
+                <div class="d-grid">
+                    <button type="submit" name="btn_class" class="btn bg-mycolor1">Add Notes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+   
+</div>
+
