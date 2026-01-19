@@ -1,0 +1,738 @@
+﻿
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Index</title>
+    <link href="~/Content/css/all.css" rel="stylesheet" />
+    <link href="~/Content/css/bootstrap.css" rel="stylesheet" />
+    <style>
+        body {
+            overflow-x: hidden;
+        }
+        :root {
+            --color1: #1cb69a;
+            --color2:#ee4a62;
+            --color3:#1f2432;
+        }
+        .bg-mycolor1 {
+            background:var(--color1);
+        }
+        .bg-mycolor2{
+            background:var(--color2);
+        }
+        .bg-mycolor3{
+            background:var(--color3);
+        }
+        .txt-color1{
+            color:var(--color1) !important;
+        }
+        .txt-color2{
+            color:var(--color2) !important;
+        }
+        .txt-color3{
+            color:var(--color3) !important;
+        }
+       .ic {
+
+        border:1px solid white;
+        height:20px;
+            width: 20px;
+            line-height: 20px;
+            transition: all .6s;
+        }
+        .ic:hover{
+            border:1px solid var(--color1);
+            color:var(--color1);
+            transition:all .6s;
+            transform:rotate(360deg);
+        }
+        .t1{
+            font-size:14px;
+        }
+        .t1 a{
+            text-decoration:none;
+            color:white;
+        }
+        #menu{
+            background:transparent !important;
+        }
+        .slider {
+            min-height: 450px;
+            background: url('../Content/images/student-2.png');
+            background-size: cover;
+           background-attachment:fixed;
+        }
+     .login{
+         background:rgba(255,255,255,.3);
+         margin-top:6%;
+         padding:4%;
+         backdrop-filter:blur(5px);
+         color:white;
+     }
+     .form-control{
+         border-radius:0px !important;
+         height:50px;
+         margin-bottom:10px;
+     }
+     .btn1{
+         height:50px;
+         width:120px;
+         border:none;
+         color:white;
+     }
+     .sicon{
+         height:90px;
+         width:90px;
+         border:1px solid var(--color2);
+         text-align:center;
+         line-height:90px;
+         border-radius:50%;
+         font-size:40px;
+         color:var(--color2);
+
+     }
+        .sicon:hover {
+            background: var(--color2);
+            color: white;
+        }
+     .ufooter a{
+         text-decoration:none;
+         color:grey;
+     }
+
+        .cardzoom {
+            transition: all ease 1s;
+        }
+
+            .cardzoom:hover {
+                transform: scale(1.1);
+                transition: all ease 1s;
+                color: var(--color2) !important;
+            }
+        .b1 {
+            min-height: 10px;
+            min-width: 100px;
+        }
+
+            .b1:hover {
+                
+                background: var(--color1);
+                border-radius: 10%;
+            }
+    </style>
+</head>
+<body>
+    <div class="container-fluid">
+        <div id="home" class="row t1 bg-mycolor3 text-light text-center py-1">
+            <div class="col-sm-4 ">
+                <a href="#faqs">FAQS </a>|
+                <a href="#contactus">Contact & Support </a>|
+                <a href="#" class="txt-color2">Sign Up</a>|
+                <a href="#" class="txt-color2">Sign In</a>
+            </div>
+            <div class="col-sm-4">
+                Welcome to My Learning Management Software
+            </div>
+            <div class="col-sm-4">
+                <i class="fa-brands fa-facebook ic"></i>
+                <i class="fa-brands fa-twitter ic"></i>
+                <i class="fa-brands fa-youtube ic"></i>
+                <i class="fa-brands fa-instagram ic"></i>
+                <i class="fa-brands fa-linkedin ic"></i>
+            </div>
+        </div>
+        <div class="row t2 py-4 shadow  bg-body-tertiary rounded">
+            <div class="col-sm-1"></div>
+            <div class="col-sm-9">
+                <div class="row">
+                    <div class="col-sm-3 fs-4 pt-1">
+                        Indeed <b class="txt-color2">
+                            Learning
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </b>
+                    </div>
+                    <div class="col-sm-5">
+                        <!--Start menu-->
+                        <nav class="navbar navbar-expand-lg bg-body-tertiary p-0" id="menu">
+                            <div class="container-fluid">
+                                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                                    <span class="navbar-toggler-icon"></span>
+                                </button>
+                                <div class="collapse navbar-collapse" id="navbarNav">
+                                    <ul class="navbar-nav">
+                                        <li class="nav-item">
+                                            <a class="nav-link active cardzoom b1" aria-current="page" href="#home"><i class="fa-solid fa-house"></i> Home</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link cardzoom b1" href="#about"><i class="fa-solid fa-address-card"></i> About Us</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link cardzoom b1" href="#contact"><i class="fa-solid fa-book"></i> Our Courses</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link cardzoom b1" href="#register"><i class="fa-solid fa-right-to-bracket"></i> Register</a>
+                                        </li>
+                                       
+                                    </ul>
+                                </div>
+                            </div>
+                        </nav>
+                        <!--End menu-->
+                    </div>
+                    <div class="col-sm-2 ">
+                        <i class="fa-regular fa-envelope txt-color2"></i>
+                       &nbsp; <b>Mail Us</b><br />
+                        abc@gmail.com
+                    </div>
+                    <div class="col-sm-2 ">
+                        <i class="fa-solid fa-phone fa-spin  txt-color2"></i>
+                        &nbsp;<b>Call Us</b><br />
+                        +91, 6306761446
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-2">
+                <div>
+                    <img src="~/Content/images/user.png" style="height:50px;" />&nbsp;<a href="/home/adminlogin" style="text-decoration:none; border-radius:10px;height:50px;"  class=" b1 text-dark">Admin login</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="row slider rounded-0">
+            <div class="col-sm-12 p-0 " style="background:rgba(0,0,0,.4)">
+                <div class="row">
+                    <div class="col-sm-1"></div>
+                    <div class="col-sm-10">
+                        <div class="row">
+                            <div class="col-sm-7 text-light">
+                                <div class="fs-1 text-light" style="line-height:45px;margin-top:18%;">
+                                    Learn <b class="txt-color2">200+</b><br /> Best online courses from <br />Indeed Learning
+                                </div>
+                                <b>Learn from Best Instructor</b>
+                                <i>Training || Development || Placement</i><br />
+                                <a href="#" class="btn bg-mycolor2 text-light ">Register <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                            <div class="col-sm-5 login">
+                                <form method="post" action="/home/login">
+                                    Username or email<br />
+                                    <div class=" input-group flex-nowrap">
+                                        <span class="input-group-text" id="addon-wrapping" style="max-height:50px"><i class="fa-solid fa-user txt-color2"></i></span>
+                                        <input type="text" name="email" class="form-control " style="max-height:50px;border-radius:0px 5px 5px 0px !important" placeholder="Username or Email" aria-label="Username" aria-describedby="addon-wrapping">
+                                    </div>
+                                    Password<br />
+                                    <div class=" input-group flex-nowrap">
+                                        <span class="input-group-text" id="addon-wrapping" style="max-height:50px"><i class="fa-solid fa-key txt-color2"></i></span>
+                                        <input type="password" name="password" class="form-control rounded" style="max-height:50px;border-radius:0px 5px 5px 0px !important" placeholder="Password" aria-label="Password" aria-describedby="addon-wrapping">
+                                    </div>
+                                    <input type="submit" class="btn bg-mycolor2" value="Login" />
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-1"></div>
+                </div>
+            </div>
+        </div>
+        <div class="row services py-5 text-center">
+            <div class="text-center fs-5 pb-3 pb-5" style="line-height:30px !important">
+                <p class="fs-2 ">Our <b class="txt-color2">Service.<i class="fa-solid fa-house-circle-exclamation"></i></b></p>
+                Our innovative electronic solutions include digitalization  qualification, supervision, ...
+            </div>
+            <div class="col-sm-1"></div>
+            <div class="col-sm-10">
+                <div class="row">
+                    <div class="col-sm-4">
+                        <i class="fa-solid fa-code sicon "></i>
+                        <h2>DEVELOPMENT</h2>
+                        <b>Software & Website Development</b>
+                        <p>Crafting Dynamic Solutions in Software and Web Development Services</p>
+                    </div>
+                    <div class="col-sm-4">
+                        <i class="fa-solid fa-robot sicon"></i>
+                        <h2>RESEARCH</h2>
+                        <b>Research, Analysis & Testing</b>
+                        <p>Elevating Industries through Research, Analysis & Innovation Expertise</p>
+                    </div> <div class="col-sm-4">
+                        <i class="fa-solid fa-user-ninja sicon"></i>
+                        <h2>TRAINING</h2>
+                        <b>Technology Training & Educational Services</b>
+                        <p>Elevating Industries through Research, Analysis & Innovation Expertise</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-1"></div>
+        </div>
+        <div class="row pt-5 aboutus  bg-body-tertiary " id="about">
+            <div class="text-center  pb-5 fs-5 pb-3" style="line-height:30px !important">
+                <p class="fs-2 ">About <b class="txt-color2">Us..<i class="fa-solid fa-house-circle-exclamation"></i></b></p>
+                Join us on this journey of growth and exploration, where technology meets ambition.
+            </div>
+            <div class="col-sm-1"></div>
+            <div class="col-sm-10">
+                <!--
+            Welcome to [Indeed Learning]
+            At [Indeed Learning], we believe in the power of education to transform lives. Our mission is to provide a comprehensive and user-friendly platform that empowers learners, educators, and organizations to achieve their educational goals through innovative technology and exceptional content.
+            Our Mission
+            Our mission is to make learning accessible, engaging, and effective for everyone. We strive to bridge the gap between traditional and digital education by offering a versatile Learning Management System that supports a wide range of learning styles and educational needs. Whether you're a student aiming to expand your knowledge, an instructor looking to deliver dynamic courses, or an organization seeking to train and upskill your team, [Indeed Learning] is here to help you succeed.
+                -->
+                <div class="row">
+                    <div class="col-sm-3">
+                        <div class="card w-100 mb-3">
+                            <div class="card-body">
+                                <i class="fa-brands fa-dropbox txt-color2 fs-2"></i><br /><br />
+                                <h5 class="card-title">Our Philosophy</h5>
+                                <p class="card-text">
+                                    The subject of philosophy is treated in a number of articles. For  major systems ofdiscussion of major systems of Eastern philosophy
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="card w-100 mb-3">
+                            <div class="card-body">
+                                <i class="fa-solid fa-bug fs-2 txt-color2"></i></i><br /><br />
+                                <h5 class="card-title">Our Mission</h5>
+                                <p class="card-text">
+                                    Well, your personal identity is how you hold yourself in the world. It's what you stand for. It's who you are to yourself and others.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="card w-100 mb-3">
+                            <div class="card-body">
+                                <i class="fa-solid fa-book fs-2 txt-color2"></i><br /><br />
+                                <h5 class="card-title">Our Vission</h5>
+                                <p class="card-text">
+                                    My personal vision is to live a life of balance and harmony, where I am able to pursue my passions while also prioritizing my physical,
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="card w-100 mb-3">
+                            <div class="card-body">
+                                <i class="fa-solid fa-diagram-successor fs-2 txt-color2"></i><br /><br />
+                                <h5 class="card-title">Key of Success</h5>
+                                <p class="card-text">
+                                    Having a positive mindset: Having a positive attitude and expecting the best can help major systems ofmajor systems of you succeed.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row p-5">
+                    <div class="col-sm-6">
+                        <h3 class="py-2">Why Us</h3>
+                        <h6>It is long establishe fact that a made</h6>
+                        <p class="py-2">
+                            Welcome to Indeed Learning,
+                            At Indeed Learning, we believe in the power of education to transform lives. Our mission is to provide a comprehensive and user-friendly platform that empowers learners, educators, and organizations to achieve their educational goals through innovative technology and exceptional content.
+                        </p>
+
+                        <h2>  Our Mission</h2>
+                        <p>
+                            Our mission is to make learning accessible, engaging, and effective for everyone. We strive to bridge the gap between traditional and digital education by offering a versatile Learning Management System that supports a wide range of learning styles and educational needs. Whether you're a student aiming to expand your knowledge, an instructor looking to deliver dynamic courses, or an organization seeking to train and upskill your team, [Indeed Learning] is here to help you succeed.
+                        </p>
+                        <div class="btn btn-outline-info">Contact Us</div>
+                    </div>
+                    <div class="col-sm-6">
+                        <img src="~/Content/LMS website photos/blog-03.jpg" style="max-height:100%;max-width:100%" />
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-sm-1"></div>
+        </div>
+        <div class="row Register pt-5 pb-2" id="register">
+            <div class="text-center fs-5 pb-5" style="line-height:30px !important">
+                <p class="fs-2 ">Register <b class="txt-color2">Us..<i class="fa-solid fa-right-to-bracket"></i></b></p>
+                You are just one step behind to join the Indeed Learning. I promise you to give my best if<br/> you will ll be a part of Indeed Learning.
+            </div>
+            <div class="col-sm-1"></div>
+            <div class="col-sm-4">
+                <img src="~/Content/images/pic2.jpg" class="rounded" height="100%" width="100%" />
+            </div>
+            <div class="col-sm-6">
+                <div class="row ">
+                    <div class="col-sm-12 p-5 rounded" style="background:#1cb69a1c">
+                        <form method="post" action="/home/adddetails" enctype="multipart/form-data">
+                            <div class="row">
+                                <div class="col-sm-6">
+                                    Name<br /><input type="text" name="fname" placeholder="Name.." class="form-control shadow mb-3 bg-body-tertiary border-0" required />
+                                </div>
+                                <div class="col-sm-6">
+                                    Email<br /><input type="text" name="email" placeholder="Email" class="form-control shadow mb-3 bg-body-tertiary border-0" required/>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-sm-6">
+                                    Mobile<br /><input type="number" name="num" placeholder="Number" class="form-control shadow mb-3 bg-body-tertiary border-0" required />
+                                </div>
+                                <div class="col-sm-6">
+                                    Profile Picture<br /><input type="file" name="file" class="form-control shadow mb-3 bg-body-tertiary border-0" required />
+                                </div>
+                            </div>  <div class="row">
+                                <div class="col-sm-6">
+                                    Course and Branch<br />
+                                    <select name="Cb" class="form-control shadow mb-3 bg-body-tertiary border-0" required>
+                                        <option>--Select Course--</option>
+                                        <option>Diploma (CS/IT)</option>
+                                    </select>
+                                </div>
+                                <div class="col-sm-6">
+                                    Year
+                                    <br />  <select name="year" class="form-control shadow mb-3 bg-body-tertiary border-0" required>
+                                        <option>--Select Year--</option>
+                                        <option>1st Year</option>
+                                        <option>2nd Year</option>
+                                        <option>3r Year</option>
+                                        <option>4th Year</option>
+                                        <option>Passout</option>
+                                    </select>
+                                </div>
+                            </div>  <div class="row">
+                                <div class="col-sm-6">
+                                    Batch     <select name="batch" class="form-control shadow mb-3 bg-body-tertiary border-0" required>
+    <option>--Batches--</option>
+    @if (ViewBag.table1.Rows.Count > 0)
+    {
+        foreach (var row in ViewBag.table1.Rows)
+        {  
+            <option value="@row[0]">@row[1]</option>
+        }
+    }
+</select>
+                                </div>
+                                <div class="col-sm-6">
+                                    Password<br />
+                                    <input type="password" name="pwd" class="form-control shadow mb-3 bg-body-tertiary border-0" placeholder="Password" required />
+                                </div>
+                            </div>  <div class="row">
+                                <div class="col-sm-6 ">
+                                    <br /><input type="submit" value="submit" class=" btn btn-primary" style="width:100px" />
+                                </div>
+
+                            </div>
+                        </form>
+
+                    </div>
+
+                </div>
+            </div>
+            <div class="col-sm-1"></div>
+        </div>
+
+        <div class="row faqs  " style="min-height:250px;" id="faqs">
+            <div class="text-center fs-3 py-4" style="line-height: 30px !important; background: #ebebeb">
+                <p class="fs-2 "> <b class="txt-color2">FAQs..<i class="fa-solid fa-person-circle-question txt-color2"></i></b></p>
+                Frequently Asked Question..?
+            </div>
+
+            <div class="col-sm-1"></div>
+            <div class="col-sm-10 ">
+                <div class="row pt-5">
+                    <div class="col-sm-7">
+                        <div class="row shadow bg-body-tertiar py-2 my-4 fs-5 " >
+                            <div class="col-sm-11">
+                            
+                               <details>
+                                   <summary>   <b>What is Indeed Learning?</b></summary>
+                                   <p>
+                                       Indeed Learning is an online platform designed to facilitate learning and training. It allows educators to create, manage, and deliver courses, while providing tools for students to engage with course materials and track their progress.
+                                   </p>
+                               </details>
+                            </div>
+                            <div class="col-sm-1"><b>+</b></div>
+                        </div>
+                        <div class="row shadow bg-body-tertiar py-2 my-4 fs-5 ">
+                            <div class="col-sm-11">
+                                <details>
+                                    <summary>   <b>What should I do if I forget my password? </b></summary>
+                                    <p>
+                                        Click on the “Forgot Password” link on the login page. Follow the instructions to reset your password. You will need access to the email address associated with your account..
+                                    </p>
+                                </details>                              
+                            </div>
+                            <div class="col-sm-1"><b>+</b></div>
+                        </div>
+                        <div class="row shadow bg-body-tertiar py-2 fs-5 my-4 " >
+                            <div class="col-sm-11">
+                                <details>
+                                    <summary>   <b> How can I access my course materials? </b></summary>
+                                    <p>
+                                        Once enrolled, go to your dashboard, select the course from your list, and you’ll be directed to the course materials, including lectures, readings, and assignments.
+                                    </p>
+                                </details>                              
+                            </div>
+                            <div class="col-sm-1"><b>+</b></div>
+                        </div>
+                        <div class="row shadow bg-body-tertiar py-2 fs-5 my-4" >
+                            <div class="col-sm-11">
+                                <details>
+                                    <summary>   <b> How do I submit assignments? </b></summary>
+                                    <p>
+                                        Access the assignment section within your course. Follow the instructions to upload your work. Ensure that your submission meets the format and deadline requirements specified by the instructor..
+                                    </p>
+                                </details>
+                               
+                            </div>
+                            <div class="col-sm-1"><b>+</b></div>
+                        </div>
+                        <div class="row shadow bg-body-tertiar py-2 fs-5 my-4" >
+                            <div class="col-sm-11">
+                                <details>
+                                    <summary>   <b>How do I enroll in a course?</b></summary>
+                                    <p>
+                                        Go to the course catalog, find the course you’re interested in, and click “Enroll.” If enrollment requires approval, you may need to wait for confirmation.
+                                    </p>
+                                </details>
+
+                            </div>
+                            <div class="col-sm-1"><b>+</b></div>
+                        </div>
+                        <div class="row shadow bg-body-tertiar py-2 fs-5 my-4 ">
+                            <div class="col-sm-11">
+                                <details>
+                                    <summary>   <b>	How can I access my course materials? </b></summary>
+                                    <p>	Once enrolled, go to your dashboard, select the course from your list, and you’ll be directed to the course materials, including lectures, readings, and assignments.</p>
+                                </details>                         
+                            </div>
+                            <div class="col-sm-1"><b>+</b></div>
+                        </div>
+                        <div class="row shadow bg-body-tertiar py-2 fs-5 my-4 ">
+                            <div class="col-sm-11">
+                                <details>
+                                    <summary>   <b>
+                                         How do I submit assignments?
+                                    </b></summary>
+                                    <p>Access the assignment section within your course. Follow the instructions to upload your work. Ensure that your submission meets the format and deadline requirements specified by the instructor</p>
+                                </details>                               
+                            </div>
+                            <div class="col-sm-1"><b>+</b></div>
+                        </div>
+                    </div>
+                    <div class="col-sm-1"></div>
+                    <div class="col-sm-4 p-4 mt-3 rounded" style="background: #f2f2f2;max-height:250px">
+                        <h2>Have A Question</h2>
+                        <p>Your one stop solution efforties web design Explor pre-mode templets</p>
+
+                        <p>Blocks and more for a sleek websites customize easily, weather</p>
+                        <div class="btn  bg-mycolor3 text-light">Contact Us</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-1"></div>
+        </div>
+        <div class="row contactus    bg-body-tertiary" id="contactus">
+            <div class="col-sm-12 py-5">
+                <div class="text-center fs-2 " style="height:50px">
+                    Contact  <b class="txt-color2">Us..<i class="fa-solid fa-location-dot txt-color2"></i> </b>
+                </div>
+            </div>
+            <div class="col-sm-12 mb-3">
+                <div class="row p3 px-5">
+                    <div class="col-sm-7">
+                        <h2>Get In Touch</h2>
+                        <p>It is a long established fact that a reader will be distracted by the readable content of the page</p>
+                        <form method="post" action="/Home/addContact">
+                            <div class="row">
+                                
+                                <div class="col-sm-6">
+                                    <input type="text" name="fname" class="form-control " placeholder="Full Name" required />
+                                </div>
+                                <div class="col-sm-6">
+                                    <input type="text" name="lname" class="form-control  " placeholder="Last Name" required />
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-sm-6">
+                                    <input type="text" name="email" class="form-control  " placeholder="Your Email" required />
+                                </div>
+                                <div class="col-sm-6">
+                                    <input type="number" name="num" class="form-control  " placeholder="Phone" />
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-sm-6">
+                                    <input type="text" name="subject" class="form-control  " placeholder="Subject" required/>
+                                </div>
+                                <div class="col-sm-6">
+                                    <select class="form-control " name="course" required>
+                                        <option>Select Courses</option>
+                                        <option>Diploma (CSE)</option>
+                                        <option>Diploma (ELX)</option>
+                                        <option>Diploma (I.T)</option>
+
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-sm-12">
+                                    <textarea rows="4" name="message" style="border:none;width:100%;padding-left:15px" placeholder="message" required></textarea>
+                                </div>
+
+                            </div>
+                            <div class="row">
+                                <div class="col-sm-6     ">
+                                    <input type="submit" value="Send Message" class=" form-control btn btn-outline-danger rounded " style="width:35%;height:100%;border-radius:8px !important" />
+                                </div>
+
+                            </div>
+                        </form>
+                    </div>
+                    <div class="col-sm-5 bg-mycolor3 rounded p-5" style="color:grey">
+                        <h2 class="text-light">Contact Info</h2>
+                        <p style="color:grey">Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece. </p>
+                        <hr class="text-light" />
+                        <i class="fa-solid fa-location-dot"></i>&nbsp;&nbsp;&nbsp;123, Lorem Ipsum, Dummy City<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FL-12345 USA<br />
+                        <i class="fa-solid fa-phone"></i> &nbsp; +(1) 123-234-456<br />
+                        <i class="fa-solid fa-envelope"></i>&nbsp; Info@EduLearn.com<br />
+                        <hr class="text-light" />
+                        <h3 class="text-light">Follow Us</h3>
+                        <div class="row">
+
+                            <div style="height: 50px; max-width: 50px; background: #ccd5f0;border-radius:50px"></div>
+                            &nbsp;
+                            <div style="height: 50px; max-width: 50px; background: #4cc2ff; border-radius: 50px"></div>   &nbsp;
+                            <div style="height: 50px; max-width: 50px; background: #5d6b99; border-radius: 50px"></div>
+                            &nbsp;
+                            <div style="height: 50px; max-width: 50px; background: #ff5ba3; border-radius: 50px"></div>
+
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d7116.568736197609!2d80.96169454220191!3d26.894468806631963!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1726581192165!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="row trainer py-3 ">
+            <div class="text-center py-5">
+                <h2 class="">Our <b class="txt-color2">Trainer <i class="fa-solid fa-user-group"></i></b></h2>
+            </div>
+            <div class="col-sm-1"></div>
+            <div class="col-sm-10">
+                <div class="row">
+                    <div class="col-sm-3">
+                        <div class="card" style="width: 18rem;">
+                            <img src="~/Content/images/rahulSir.jpeg" height="220px" class="card-img-top" alt="...">
+                            <div class="card-body text-center">
+                                <h2 class="text-center">Rahul Sir</h2>
+                                <p class="text-center">Full Stack Developer</p>
+                                <p class="card-text">Rahul Soni is the Founder and Managing Director of Techpile Technology.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="card" style="width: 18rem;">
+                            <img src="~/Content/images/DivyaMam.jpeg" height="220px" class="card-img-top" alt="...">
+                            <div class="card-body text-center">
+                                <h2 class="text-center">Divya Mam</h2>
+                                <p class="text-center">Programer</p>
+                                <p class="card-text">Project Manager at Techpile Technology Pvt. Ltd. Lucknow | M.Tech in Computer Science </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="card text-center" style="width: 18rem;">
+                            <img src="~/Content/LMS website photos/ab.jpeg" height="220px" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h2 class="text-center">Abhishek  Sir</h2>
+                                <p class="text-center">.NET CORE</p>
+                                <p class="card-text">
+                                    Passionate .NET Developer | Expert in C# and ASP.NET | Seeking Innovative Projects
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-3">
+                        <div class="card text-center" style="width: 18rem;">
+                            <img src="~/Content/images/val2.jpeg" height="220px" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <h2 class="text-center">Vikas Sir</h2>
+                                <p class="text-center">Personal development</p>
+                                <p class="card-text">Some quick example text to build on the card title and make up the  content.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+               
+
+            </div>
+            <div class="col-sm-1"></div>
+        </div>
+        <div class="row ufooter p-5 " style="background: #f0f4f5;min-height:350px;">
+            <div class="col-sm-3">
+                <p class="py-3">Corporate Logo</p>
+                <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout the readable content of a page. </p>
+                <b>Add:</b>70-80 Upper St Norwitch NR2<br />
+                <b>Call:</b>+01 123 5641 231
+                <b>Email:</b>info@edublink.com
+            </div>
+            <div class="col-sm-5">
+                <div class="row">
+                    <div class="col-sm-6" style="line-height:30px">
+                        <h2 class="py-3">Online Platform</h2>
+                        <a href="#">About</a><br />
+                        <a href="#">Courses</a><br />
+                        <a href="#">Instructor</a><br />
+                        <a href="#">Events</a><br />
+                        <a href="#">Instructor profile</a><br />
+                        <a href="#">Purchase Guide</a><br />
+                        <a href="#">About</a>
+                    </div>
+                    <div class="col-sm-6" style="line-height:30px">
+                        <h2 class="py-3">Links</h2><br />
+                        <a href="#">Contact Us</a><br />
+                        <a href="#">Gallery</a><br />
+                        <a href="#">News & Articales</a><br />
+                        <a href="#">FAQ's'</a><br />
+                        <a href="#">Sign In/Registration</a><br />
+                        <a href="#">Comming Soon</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-4">
+                <h2 class="py-3">Contact</h2>
+                Enter your email address to register to our newsletter subscriptio<br />
+                <div class="row">
+                    <div class="col-sm-6">
+                        <input type="text" placeholder="Your email" class="form-control" style="border:none;" />
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="btn btn-success" style="height:100%;line-height:50px">Subscription &rarr;</div>
+                    </div>
+
+                </div>
+                <div class="col-sm-12">
+                    <i class="fa-brands fa-facebook-f " style="color: #1b77f3;"></i>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <i class="fa-brands fa-twitter " style="color: #1aa1f0;"></i>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <i class="fa-brands fa-linkedin-in " style="color: #1762ae;"></i>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <i class="fa-brands fa-youtube " style="color: #d81a1f;"></i>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <i class="fa-brands fa-instagram " style="color: #c990ba;"></i>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </div>
+
+            </div>
+        </div>
+        <div class="row bfooter  text-center text-light py-2 bg-mycolor3" style="min-height:45px;">
+            <div class="col-sm-6">
+                Developed By : Rajendra Chauhan
+            </div>
+            <div class="col-sm-6">
+                &copy;Techpile Technology Pvt Ltd.
+            </div>
+        </div>
+    </div>
+    <script src="~/Content/js/bootstrap.bundle.js"></script>
+</body>
+</html>

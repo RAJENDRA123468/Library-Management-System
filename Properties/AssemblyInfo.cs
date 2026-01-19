@@ -5,11 +5,19 @@ using System.Runtime.InteropServices;
 // General Information about an assembly is controlled through the following
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
+<<<<<<< HEAD
 [assembly: AssemblyTitle("LMS_Library_Management_System_")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("HP")]
 [assembly: AssemblyProduct("LMS_Library_Management_System_")]
+=======
+[assembly: AssemblyTitle("LMS")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("HP")]
+[assembly: AssemblyProduct("LMS")]
+>>>>>>> 2425ef3c89d2db9b48a4c62a1f1ad08f282f0c37
 [assembly: AssemblyCopyright("Copyright © HP 2024")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
@@ -20,7 +28,11 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // The following GUID is for the ID of the typelib if this project is exposed to COM
+<<<<<<< HEAD
 [assembly: Guid("bdb2198c-4bb9-4029-b056-faada883e16f")]
+=======
+[assembly: Guid("15b3ad01-6c2b-4344-a489-ce253a964226")]
+>>>>>>> 2425ef3c89d2db9b48a4c62a1f1ad08f282f0c37
 
 // Version information for an assembly consists of the following four values:
 //

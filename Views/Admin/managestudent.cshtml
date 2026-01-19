@@ -1,59 +1,54 @@
 ﻿
 @{
-    ViewBag.Title = "managestudent";
+    ViewBag.Title = "ManageStudent";
     Layout = "~/Views/Shared/AdminLayout.cshtml";
 }
 
-<div class="container ">
-    <div class="row my-4 ">
-        <h2 class="text-center my-2 text-primary">Manage Students</h2>
-        
-        <div class="col-sm-12  ">
-            <table class="table table-bordered  table-hover" id="myTable" style="font-size:12px">
+<div class="container">
+    <div class="row fs-3 pt-1 m-3">
+        <center>LIST OF ALL <b class="txt-color2">REGISTERED STUDENT</b></center>
+    </div>
+    <div class="row">
+      
+        <div class="col-sm-12">
+            <table class="table table-bordered table-hover" id="myTable" >
                 <thead class="table-dark">
                     <tr>
-
-                        <th>User_id</th>
-                        <th>Name</th>
-                        <th>Mobole No</th>
-                        <th>Email Id</th>
-                        <th>Password</th>
-                        <th>Date of birth</th>
-                        <th>Profile</th>
-                        <th>Date</th>
-                        <th>Address</th>
-                        <th>Status</th>
-
-
+                        <td>Name</td>
+                        <td>Mobile No.</td>
+                        <td>Email ID</td>
+                        <td>Password</td>
+                        <td>Course & Branch</td>
+                        <td>Year</td>
+                        <td>Picture</td>
+                        <td>Batch Name</td>
+                        <td>Status</td>
+                        <td>Reg Date</td>
                     </tr>
                 </thead>
                 <tbody>
-                    @if(ViewBag.data.Rows.Count > 0)
-                    {
-                        foreach (var row in ViewBag.data.Rows)
-                        {
-
-
+                    @if(ViewBag.data.Rows.Count > 0) { 
+                    foreach(var row in ViewBag.data.Rows)
+                {
                             <tr>
-                                <td>@row["user_id"]</td>
-                                <td>@row["full_name"]</td>
-                                <td>@row["phone_number"]</td>
-                                <td>@row["email"]</td>
+                                <td>@row["name"]</td>
+                                <td>@row["mobno"]</td>
+                                <td>@row["emailid"]</td>
                                 <td>@row["password"]</td>
-                                <td>@row["date_of_birth"]</td>
-                                <td><img src="~/Content/user/@row["pic"]" height="60" width="60" /></td>
-                                <td>@row["registration_date"]</td>
-                                <td>@row["address"]</td>
-
-                                <td><a href="/admin/updatestatus?email=@row["email"]&status=@(Convert.ToInt32(row["status"]))"> <button class=" btn btn-danger">@row["status"]</button></a></td>
-
+                                <td>@row["course"]</td>
+                                <td>@row["year"]</td>
+                                <td><img src="~/Content/profile_pic/@row["picture"]" style="height:80px;width:80px" /></td>
+                                <td>@row[12]</td>
+                                <td><a href="/admin/updatestatus?email=@row["emailid"]&status=@(Convert.ToInt32(row[9]))"><button class="btn btn-danger">@row[9]</button>
+                                    </a></td>
+                                <td>@row["regdate"]</td>
                             </tr>
-                        }
+                }
                     }
                 </tbody>
             </table>
         </div>
-        </div>
+      
     </div>
-
+</div>
 

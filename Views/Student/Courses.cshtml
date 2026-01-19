@@ -1,0 +1,33 @@
+﻿
+@{
+    ViewBag.Title = "Courses";
+    Layout = "~/Views/Shared/StudentLayout.cshtml";
+}
+
+<div class="container">
+    <div class="fs-3 my-2 text-center">My <b class="txt-color2">Courses</b></div>
+    <div class="row py-3">
+        @if (ViewBag.cat.Rows.Count > 0)
+        {
+            foreach (var row in ViewBag.cat.Rows)
+            {
+
+       
+        <div class="col-sm-3">
+            <a href="/student/VideoLecture?catid=@row[0]">
+                <div class="card mx-auto position-relative rounded-3 border-0 shadow-lg p-2" style="width: 18rem;">
+                    <img src="~/Content/catpic/@row[2]" class="card-img-top img-fluid " alt="...">
+                    <div class="position-absolute badge bg-mycolor2 top-5 start-5">@row[3]</div>
+                    <div class="card-body">
+                        <h5 class="card-title text-center">@row[1]</h5>
+                    </div>
+                </div>
+            </a>
+        </div>
+        }
+        }
+
+    </div>
+ 
+</div>
+
