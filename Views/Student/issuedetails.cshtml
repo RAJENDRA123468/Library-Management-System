@@ -1,0 +1,63 @@
+﻿
+@{
+    ViewBag.Title = "issuedetails";
+    Layout = "~/Views/Shared/StudentLayout.cshtml";
+}
+
+
+
+
+<div class="container">
+
+    <div class="row mb-3">
+        <h2 class="text-center my-2  text-primary">Issue Book</h2>
+        <div class="col-sm-12 py-3 w-50 mx-auto " style="background: #cfe2ff">
+            <form method="post" action="/student/issuedetailss">
+                <div class="row">
+                    <div class="col-sm-6">
+
+
+                        <label>User Id</label>
+                        <select name="user_id" required class="form-control">
+                            <option>--select--</option>
+                            @if (ViewBag.table2.Rows.Count > 0)
+                            {
+                                foreach (var row in ViewBag.table2.Rows)
+                                {
+                                    <option value="@row["user_id"]">@row["user_id"]</option>
+                                }
+                            }
+                        </select>
+                        <input type="submit" required value="Sumbit" class=" form-control my-3 btn btn-success" />
+
+                    </div>
+                    <div class="col-sm-6">
+
+                        <label>Stock Id</label>
+                        <select name="book_id" required class="form-control">
+                            <option>--select--</option>
+                            @if (ViewBag.table1.Rows.Count > 0)
+                            {
+                                foreach (var row in ViewBag.table1.Rows)
+                                {
+                                    <option value="@row["stock_id"]">@row["stock_id"]</option>
+                                }
+                            }
+                        </select>
+                        <label>Due Date</label>
+                        <input type="date" required placeholder="Due Date" class="form-control" name="duedate" />
+                        <label>Issue Date</label>
+                        <input type="date" required placeholder="Issue Date" class="form-control" name="issuedate" />
+
+                    </div>
+                    
+                </div>
+               
+
+               
+            </form>
+        </div>
+    </div>
+
+</div>
+

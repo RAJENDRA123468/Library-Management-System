@@ -1,0 +1,50 @@
+﻿
+@{
+    ViewBag.Title = "returnbook";
+    Layout = "~/Views/Shared/StudentLayout.cshtml";
+}
+
+
+<div class="container">
+
+    <div class="row mb-3">
+        <h2 class="text-center my-2  text-primary">Return Book</h2>
+        <div class="col-sm-12 py-3 w-50 mx-auto " style="background: #cfe2ff">
+            <form method="post" action="/student/returnbookss">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <label>Issue Id</label>
+                        <select name="issue_id" required class="form-control">
+                            <option>--select--</option>
+                            @if(ViewBag.data.Rows.Count > 0)
+                            {
+                                foreach (var row in ViewBag.data.Rows)
+                                {
+
+
+
+
+                                    <option value="@row[0]">@row[0]</option>
+
+
+
+                                    <a href="/student/dashboard?returnb=@row["issue_id"]"> <input type="submit" required value="Sumbit" class=" form-control my-3 btn btn-success" /></a>
+                                }
+                            }
+                        </select>
+                        </div>
+                   
+
+                </div>
+
+
+
+            </form>
+        </div>
+    </div>
+
+</div>
+
+
+
+

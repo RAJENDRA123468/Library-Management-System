@@ -1,0 +1,36 @@
+﻿
+@{
+    ViewBag.Title = "plenty";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+
+<div class="container-fluid w-75">
+    <div class="row my-4 ">
+        <h2 class="text-center my-2 text-primary">Penalty</h2>
+        <div class="col-sm-12 max-auto rounded-2 py-3" style="max-height: 350px; background: #cfe2ff">
+            <h2 class="my-3">Penalty</h2>
+            <form method="post" action="/admin/plentyset">
+                <select name="user_id" required class="form-control">
+                    <option>--select--</option>
+                    @if (ViewBag.data.Rows.Count > 0)
+                    {
+                        foreach (var row in ViewBag.data.Rows)
+                        {
+                            <option value="@row[0]">@row[0]</option>
+                        }
+                    }
+                </select>
+
+                <label>Fine Amount </label>
+                <input type="number" required placeholder="Fine Added" class="form-control" name="fine" />
+                <label>Paid Date</label>
+                <input type="Date" required placeholder="Paid Date" class="form-control" name="paid" />
+                <br />
+                <button type="submit" class="btn btn-success">Submit</button>
+            </form>
+        </div>
+        
+    </div>
+</div>
+
+

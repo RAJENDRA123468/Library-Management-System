@@ -1,0 +1,46 @@
+﻿
+@{
+    ViewBag.Title = "plenty";
+    Layout = "~/Views/Shared/StudentLayout.cshtml";
+}
+
+<div class="container w-50">
+    <div class="row">
+        <div class="col-sm-12">
+            <h2 class="text-center my-2 text-primary">Penalty Status</h2>
+            <table class=" table table-bordered table-hover" id="myTable">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Fine ID</th>
+                        <th>User Id</th>
+                        <th>Amount</th>
+
+                        <th>Paid Date</th>
+
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (ViewBag.data.Rows.Count > 0)
+                    {
+                        foreach (var row in ViewBag.data.Rows)
+                        {
+
+
+                            <tr>
+                                <td>@row[0]</td>
+                                <td>@row[1]</td>
+                                <td>@row[2]</td>
+                                <td>@row[3]</td>
+
+
+
+                            </tr>
+                        }
+                    }
+                </tbody>
+            </table>
+
+        </div>
+    </div>
+</div>
+

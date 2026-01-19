@@ -1,0 +1,273 @@
+﻿@{
+    ViewBag.Title = "SignUp Member";
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link href="~/Content/css/all.min.css" rel="stylesheet" />
+    <link href="~/Content/css/bootstrap.min.css" rel="stylesheet" />
+    <script src="~/Content/js/bootstrap.bundle.min.js"></script>
+    <title>Sign Up</title>
+    <style>
+        body {
+            overflow-x: hidden;
+        }
+
+        .error {
+            color: red;
+        }
+
+        a {
+            text-decoration: none
+        }
+    </style>
+</head>
+<body>
+    <div class="container-fluid px-0">
+        <nav class="navbar navbar-expand-sm bg-primary navbar-dark ">
+            <div class="container-fluid">
+                <a class="navbar-brand fs-3" href="index"><img  src="~/Content/imges/logo-removebg-preview-300x293.png" height="49" width="49" />&nbsp;&nbsp;<b style="font-size:30px;font-family:arial"><b class="text-danger">E-library</b></b></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="text-light btn btn-sm btn-primary nav-link fs-5 " aria-current="page" href="index">Home</a>
+                        </li>
+
+
+
+
+                    </ul>
+
+                </div>
+                <div>
+                    <a class="fs-4 btn btn-sm btn-primary" href="login">Sign In</a>
+
+                </div>
+            </div>
+        </nav>
+        <div class="jumbotron text-center alert alert-primary" style="margin-bottom:0">
+            <h1>Library Management System</h1>
+            <p>Building community. Inspiring readers. Expanding book access!</p>
+        </div>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-sm-2 border  border-info" style="background: #b5f7ce">
+                    <h2 class="py-2">Filter</h2>
+
+
+
+                    <ul class="nav nav-pills flex-column">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Enter Valid Details</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link  fs-3" href="#">Email:-</a>
+                        </li>
+                        <p class="text-danger">(example@gmail.com)</p>
+                        <li class="nav-item">
+                            <a class="nav-link  fs-3" href="#">Password:-</a>
+                        </li>
+                        <p class="text-danger">( Plese enter strong password include special character and alphanumeric character )</p>
+                        <li class="nav-item">
+                            <a class="nav-link  fs-3" href="#" tabindex="-1">Phone No:-</a>
+                        </li>
+                        <p class="text-danger">(Plese enter 10 digit number 0-9  )</p>
+                    </ul>
+                </div>
+                <div class="col-sm-10 border border-info" style="background: #e1eff0">
+                    <div class="container my-3">
+                        <div class="row">
+                            <h3 class="text-center"><font style="border-bottom: 2px solid #0a00ff">Sign</font> Up</h3>
+                            <div class="col-sm-12">
+                                <form method="post" action="/home/regdata" id="validationForm" enctype="multipart/form-data">
+                                    <div class="row  mx-5">
+
+                                        <div class="col-sm-6">
+
+                                            <label><b>Full Name</b></label>
+                                            <input type="text" placeholder="Enter Your Name" name="fName" class="form-control" required />
+                                            <label><b>Contact No</b> </label>
+                                            <input type="number" placeholder="Enter your mobile number" name="num" id="numberInput" oninput="validateNumber()" class="form-control" required />
+                                            <p id="message"></p>
+                                            <label><b>Branch</b> </label>
+                                            <select name="branch" required class="form-control">
+                                                <option>--select--</option>
+                                                @if(ViewBag.data.Rows.Count > 0)
+                                                {
+                                                    foreach (var row in ViewBag.data.Rows)
+                                                    {
+                                                        <option value="@row[0]">@row[1]</option>
+                                                    }
+                                                }
+                                            </select>
+                                            <label><b>Full Address</b> </label>
+                                            <textarea type="text" cols="100" rows="1" name="address" class="form-control"></textarea>
+
+
+                                            <input type="submit" class=" my-4 bg-primary form-control fs-5 w-100" value="Submit">
+                                            <a href="index" style="border-bottom:2px solid black">Back to home screen</a>
+
+
+                                        </div>
+                                        <div class="col-sm-6">
+
+                                            <label><b>Picture</b></label>
+                                            <input type="file" class="form-control" placeholder="Your Picture" name="pic" required />
+
+                                            <label><b>Date of birth</b></label>
+                                            <input type="Date" placeholder="DD/MM/YYYY" name="dob" class="form-control" required />
+                                            <label><b>Email</b></label>
+                                            <input type="text" id="emailInput" oninput="validateEmail()" placeholder="Enter Your Email" name="email" required class="form-control" />
+                                            <p id="emailmessage"></p>
+
+
+
+
+
+                                            <label><b>Password</b> </label>
+                                            <input type="password" placeholder="Password" onkeyup="validatePassword()" name="passwd" class="form-control" />
+                                            <div id="message2"></div>
+                                          
+                                                </div>
+
+                                    </div>
+                                </form>
+
+                                <script>
+                                    function validateNumber() {
+                                        const inputValue = document.getElementById('numberInput').value;
+
+                                        // Regular expression to check if the input is a number and has exactly 10 digits
+                                        const isValid = /^\d{10}$/.test(inputValue);
+
+                                        const messageElement = document.getElementById('message');
+
+                                        if (isValid) {
+                                            // If valid 10-digit number
+                                            messageElement.textContent = "Valid 10-Digit Number!";
+                                            messageElement.className = "valid";
+                                        } else {
+                                            // If invalid (either not a number or not exactly 10 digits)
+                                            messageElement.textContent = "Error: Please enter exactly 10 digits.";
+                                            messageElement.className = "error";
+                                        }
+                                    }
+                                    function validateEmail() {
+                                        const inputValue = document.getElementById('emailInput').value;
+
+                                        // Regular expression for validating email
+                                        const emailRegex = /^[a-zA-Z0-9._%+-]+@@gmail\.com$/;
+
+                                        const messageElement = document.getElementById('emailmessage');
+
+                                        if (emailRegex.test(inputValue)) {
+                                            // If the email is valid
+                                            messageElement.textContent = "Valid Email!";
+                                            messageElement.className = "valid";
+                                        } else {
+                                            // If the email is invalid
+                                            messageElement.textContent = "Error: Please enter a valid email address.";
+                                            messageElement.className = "error";
+                                        }
+                                    }
+
+                                        function validatePassword() {
+                                            var password = document.getElementById("password").value;
+                                        var message = document.getElementById("message");
+
+                                        // Regular expression to check if password contains only digits
+                                        var regex = /^\d+$/;
+
+                                        if (regex.test(password)) {
+                                            message.textContent = "Password is valid (only digits).";
+                                        message.style.color = "green";
+                                            } else {
+                                            message.textContent = "Password must contain only digits!";
+                                        message.style.color = "red";
+                                            }
+                                        }
+
+                                </script>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row ufooter p-5 " style="background: #cfe2ff;min-height:350px;">
+            <div class="col-sm-3">
+                <h2>Library System</h2>                <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout the readable content of a page. </p>
+                <b>Add:</b>70-80 Upper St Norwitch NR2<br />
+                <b>Call:</b>  +01 123 5641 231
+                <b>Email:</b>  info@edublink.com
+            </div>
+            <div class="col-sm-5">
+                <div class="row">
+                    <div class="col-sm-6" style="line-height:30px">
+                        <h2 class="py-3">Online Platform</h2>
+                        <a href="/home/#about">About</a><br />
+                        <a href="/home/#Title">Title</a><br />
+
+
+
+                        <a href="home/#contact">contact Us</a><br />
+                        <a href="/home/#faqs">Faqs</a><br />
+                        <a href="/home/login">Login</a>
+                    </div>
+                    <div class="col-sm-6" style="line-height:30px">
+                        <h2 class="py-3">Links</h2><br />
+                        <a href="/home/#contact">Contact Us</a><br />
+
+                        <a href="/home/#Title">News & Articales</a><br />
+                        <a href="/home/#faqs">FAQ's'</a><br />
+                        <a href="/home/signup">Sign Up/Registration</a><br />
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-4">
+                <h2 class="py-3">Contact</h2>
+                Enter your email address to register to our newsletter subscriptio<br />
+                <div class="row">
+                    <div class="col-sm-6">
+                        <input type="text" placeholder="Your email" class="form-control" style="border:none;" />
+                    </div>
+                    <div class="col-sm-6">
+                        <a href="/home/#contactus"> <div class="btn btn-success" style="height:100%;line-height:50px">Subscription &rarr;</div></a>
+</div>
+
+                </div>
+                <div class="col-sm-12">
+                    <a href="https://www.facebook.com/profile.php?id=100080904483609">
+                        <i class="fa-brands fa-facebook-f " style="color: #1b77f3;"></i>
+                    </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="https://x.com/rc7874324"> <i class="fa-brands fa-twitter " style="color: #1aa1f0;"></i></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="https://www.linkedin.com/in/rajendrachauhan/">
+                        <i class="fa-brands fa-linkedin-in " style="color: #1762ae;"></i>
+                    </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="https://studio.youtube.com/channel/UC9SCESWju_ZLO-4V9ikGIYA/videos/upload?filter=%5B%5D&sort=%7B%22columnType%22%3A%22date%22%2C%22sortOrder%22%3A%22DESCENDING%22%7D"> <i class="fa-brands fa-youtube " style="color: #d81a1f;"></i></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="https://www.instagram.com/rajendra_rc1912/"> <i class="fa-brands fa-instagram " style="color: #c990ba;"></i></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                </div>
+
+            </div>
+        </div>
+        <div class="row bfooter  text-center text-light py-2 bg-dark" style="min-height:45px;">
+            <div class="col-sm-6">
+                &copy;Developed By : Project Commitiee
+            </div>
+            <div class="col-sm-6">
+                Rajendra Rampravesh Ravi Orabh
+            </div>
+        </div>
+    </div>
+</body>
+</html>

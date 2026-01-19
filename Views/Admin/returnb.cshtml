@@ -1,0 +1,47 @@
+﻿
+@{
+    ViewBag.Title = "returnb";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+
+
+
+<div class="container w-75">
+    <div class="row">
+        <div class="col-sm-12">
+            <h2 class="text-center my-2 text-primary">Return Book</h2>
+            <table class=" table table-bordered table-hover" id="myTable">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Return ID</th>
+                        <th>Issue Id</th>
+
+                        <th>Return Date</th>
+
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (ViewBag.data.Rows.Count > 0)
+                    {
+                        foreach (var row in ViewBag.data.Rows)
+                        {
+
+
+                            <tr>
+                                <td>@row[0]</td>
+                                <td>@row[1]</td>
+                                <td>@row[2]</td>
+
+
+
+                            </tr>
+                        }
+                    }
+                </tbody>
+            </table>
+
+        </div>
+    </div>
+</div>
+
+

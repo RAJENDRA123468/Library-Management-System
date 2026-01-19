@@ -1,0 +1,167 @@
+﻿
+@{
+    ViewBag.Title = "Dashboard";
+    Layout = "~/Views/Shared/StudentLayout.cshtml";
+}
+<style>
+    .a{
+        height:150px;
+    }
+    .b {
+        
+        transition: transform .5s ease;
+    }
+
+        .b:hover {
+            transition: transform .5s ease;
+            transform: scale(.8)
+        }
+</style>
+<div class="container-fluid px-0 w-100" >
+    <div class="row w-100">
+        <div class="col-sm-3 py-4 px-0 border border-info bg-success">
+
+
+
+
+            @if (Session["email"] == null)
+            {
+
+
+                <script>
+                    alert("Please login first");
+                    window.location.href = "/home/index";
+                </script>
+            }
+            else
+            {
+                <h3 class=" text-center ">My Account</h3>
+                <img  src="~/Content/user/@Session["pic"]" class="rounded d-block mx-auto" height="100" width="100 " />
+                <hr class="text-light" />
+               
+                    <div class="px-2 fs-5 text-light"><b class=" text-dark">Name - </b>@Session["full_name"] </div>
+                    <div class="px-2 fs-5 text-light"><b class=" text-dark">User Id - </b>@Session["user_id"] </div>
+                    <div class="px-2 fs-5 text-light"><b class=" text-dark">Email Id - </b>@Session["email"] </div>
+            
+                    <div class="px-2 fs-5 text-light"><b class=" text-dark">Phone No.- </b>@Session["phone_number"] </div>
+                    <div class="px-2 fs-5 text-light"><b class=" text-dark">Date Of Birh- </b>@Session["date_of_birth"] </div>
+                
+                      
+                        
+                    
+              
+
+
+            }
+
+
+
+        </div>
+            <div class="col-sm-9">
+                <div class="row  my-4">
+                   
+                    <div class="col-sm-3  b  px ">
+                        <a href="/student/plenty">
+                            <div class="bg-primary rounded py-3 a">
+                                <h3 class="text-center pt-3">Plenty</h3>
+                            </div>
+                        </a>
+                    </div>
+                  
+                    <div class="col-sm-3 b px-4 ">
+                        @if (ViewBag.data1.Rows.Count > 0)
+                        {
+
+                            foreach (var row in ViewBag.data1.Rows)
+                            {
+                                <a href="/student/Book?bookid=@row[0]">
+                                    <div class="bg-success rounded a">
+                                        <h3 class="text-center pt-2">Total Author</h3>
+
+                                        <h2 class="text-center">@row[0]</h2>
+                                       
+                                    </div>
+                                </a>
+                            }}
+                            </div>
+                    <div class="col-sm-3  b px-4 ">
+                        <a href="/student/book" style="text-decoration:none">
+                            <div class="a rounded bg-primary" >
+
+                                <h3 class="text-center pt-3">Total  book</h3>
+                                @if(ViewBag.data3.Rows.Count > 0)
+                                {
+
+                                    foreach (var row in ViewBag.data3.Rows)
+                                    {
+                                        <h2 class="text-center">@row[0]</h2>
+                                    }
+                                }
+
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-sm-3 b  px-4 ">
+                        <div class="a rounded" style="background: #f5cc84;">
+                            <h3 class="text-center pt-3">Total  Student</h3>
+                            @if(ViewBag.data4.Rows.Count > 0)
+                            {
+
+                                foreach (var row in ViewBag.data4.Rows)
+                                {
+                                    <h2 class="text-center">@row[0]</h2>
+                                }
+                            }
+                        </div>
+                    </div>
+
+                </div>
+                <div class="row my-4">
+                    <div class="col-sm-6 px-4 ">
+                        <img src="~/Content/imges/book1.jpg" class="rounded w-100"  height="200"/>
+                    </div>
+                    <div class="col-sm-3 b px-4 ">
+                        <div class="row">
+                            <div class="col-sm-12">
+                                
+                                     @if(ViewBag.data5.Rows.Count > 0)
+        {
+
+            foreach (var row in ViewBag.data5.Rows)
+            {
+                <a href="/student/issuebook" style="text-decoration:none">
+                    <div class="a rounded my-4" style="background: #8a7dc8;">
+                        <h3 class="text-center pt-3">Total <br>Issue Book</h3>
+                        <h2 class="text-center ">@row[0]</h2>
+                    </div>
+                </a>
+
+            }
+        }
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <div class="col-sm-3 b px-4 ">
+                        <div class="row">
+                            <div class="col-sm-12">
+                                
+                                    <a href="/student/changepass" style="text-decoration:none">
+                                        <div class="a rounded my-4" style="background: #8a7dc8;">
+                                            <h3 class="text-center pt-4">Change <br />Password</h3>
+                                            <h2 class="text-center "></h2>
+                                        </div>
+                                    </a>
+                                  
+                            </div>
+
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+
+    </div>
+

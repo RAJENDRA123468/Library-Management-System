@@ -1,0 +1,40 @@
+﻿
+@{
+    ViewBag.Title = "issuebook";
+    Layout = "~/Views/Shared/StudentLayout.cshtml";
+}
+
+
+<div class="container-fluid">
+
+    <h2 class="text-primary text-center"> Issue BOOK</h2>
+    <div class="row px-5 ">
+     
+
+            @if (ViewBag.data.Rows.Count > 0)
+            {
+
+                foreach (var row in ViewBag.data.Rows)
+                {
+                    <div class="card mx-2" style="width: 18rem;">
+                        @*  <img src="~/Content/BookPhotos/@row[4]" height="100" width="100" class="card-img-top" alt="...">*@
+                        <div class="card-body">
+
+                            <p class="card-text">Issue Id - @row[0]</p>
+                            <p class="card-text">User Id- @row[1]</p>
+                            <p class="card-text">Book Id  - @row[2]</p>
+                            <p class="card-text">Issue Date  - @row[3]</p>
+
+                            <p class="card-text">Due Date @row[4]</p>
+                            <a href="/student/returnbook" class="btn btn-danger">Go return book</a>
+                        </div>
+                    </div>
+                }
+            }
+        </div>
+
+   
+</div>
+
+
+

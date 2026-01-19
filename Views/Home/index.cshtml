@@ -1,0 +1,529 @@
+﻿
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta name="viewport" content="width=device-width" />
+        <title>@ViewBag.Title</title>
+        <link href="~/Content/css/all.min.css" rel="stylesheet" />
+        <link href="~/Content/css/bootstrap.min.css" rel="stylesheet" />
+        <script src="~/Content/js/bootstrap.bundle.min.js"></script>
+
+        <style>
+            body {
+                overflow-x: hidden;
+            }
+            a{
+                text-decoration:none
+            }
+            .fakeimg {
+                height: 100px;
+                width: 100px;
+                transition: transform .5s ease;
+
+            }
+            .fakeimg:hover{
+               
+                transition:transform .5s ease ;
+                transform:scale(.8)
+            }
+            .img {
+                
+                transition: transform .5s ease;
+            }
+            .img:hover {
+                transition: transform .5s ease;
+                transform: scale(.8)
+            }
+            .c{
+                transition: transform .5s ease;
+            }
+
+                .c:hover {
+                    transition: transform .5s ease;
+                    transform: scale(1.05)
+                }
+            
+        </style>
+    </head>
+    <body>
+        <div class="container-fluid px-0">
+            <nav class="navbar navbar-expand-sm bg-primary navbar-dark ">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="Index"><img  src="~/Content/imges/logo-removebg-preview-300x293.png" height="49" width="49" />&nbsp;&nbsp;<b style="font-size:30px;font-family:arial"><b class="text-danger">E-library</b> </b></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav fs-5">
+                            <li class="nav-item">
+                                <a class=" btn btn-sm btn-primary text-light nav-link " aria-current="page" href="#">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="btn btn-sm btn-primary text-light nav-link" href="#Title">Library Collection</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class=" btn btn-sm btn-primary text-light nav-link" href="#faqs">Faqs</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="btn btn-sm btn-primary text-light nav-link" href="#contactus">Contact Us</a>
+                            </li>
+
+
+                        </ul>
+
+                    </div>
+                    <div>
+
+                        <a class=" fs-5 btn btn-sm btn-primary" href="/Home/Login">Sign Up</a>
+                        <a class=" fs-5 btn btn-sm btn-primary" href="/Home/SignUp">Sign In</a>
+                    </div>
+                </div>
+            </nav>
+            <div class="jumbotron text-center alert alert-primary" style="margin-bottom:0">
+                <h1>Library Management System</h1>
+                <p>Building community. Inspiring readers. Expanding book access!</p>
+            </div>
+
+            <div class="row ">
+                <div class="col-sm-12 ">
+                    <div id="carouselExampleInterval" class="carousel slide w-100" data-bs-ride="carousel">
+                        <div class="carousel-inner w-100 ">
+                            <div class="carousel-item active" data-bs-interval="3000">
+                                <img src="~/Content/imges/slid1.jpg" height="400" class="d-block w-100" alt="..">
+                            </div>
+                            <div class="carousel-item" data-bs-interval="3000">
+                                <img src="~/Content/imges/slide2.jpg" height="400" class="d-block w-100" alt="...">
+                            </div>
+                            <div class="carousel-item" data-bs-interval="3000">
+                                <img src="~/Content/imges/slide3.jpg" height="400" class="d-block w-100" alt="...">
+                            </div>
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+            </div>
+            <div class=" py-3 px-5 container-fluid shadow-sm bg-body-tertiary" id="Title" style="background: #edf0ee">
+                <div class="row  py-2 px-5">
+                    <div class="col-sm-12">
+                        <h2>Journey to the Unknown</h2>
+                        <h5>For an adventure or fantasy story, Dec 7, 2023</h5>
+                        <a href="https://www.amazon.in/JOURNEY-LIFE-journey-destination-exploration/dp/1648052908"><div class="fakeimg1 "><img class="fakeimg rounded" src="~/Content/imges/Untitled-1.jpg" /></div></a>
+
+                        <p>The story delves into the emotional and psychological transformations that occure when one faces the unknown, exploring thems of courage, trust, and the power of hope</p>
+
+                        <h2>Seeds of Change</h2>
+                        <h5>Greats for motivational or self-help books, Sep 2, 2017</h5>
+                        <a href="https://www.amazon.in/s?k=seeds+of+change+book&i=stripbooks&adgrpid=64436050968&ext_vrnc=hi&hvadid=597007010594&hvdev=c&hvlocphy=1007824&hvnetw=g&hvqmt=e&hvrand=7178249047961520939&hvtargid=kwd-370154149607&hydadcr=23613_2222151&tag=googinhydr1-21&ref=pd_sl_3811dk49kz_e"><div class="fakeimg1"><img class="fakeimg rounded" src="~/Content/imges/book3.jpg" /></div></a>
+
+                        <p>Seeds of Change is an inspiring narrative about grouth, transformation, and the power of small beginnigs.</p>
+                    </div>
+                </div>
+                <div class="row mx-5 mt-3 ">
+                    <div class="container ">
+                        <div class="row     ">
+                            <div class="col-sm-4">
+                                <div class="img rounded fa-panel panel-primary">
+                                    <div class="panel-heading"><b>BLACK FRIDAY DEAL</b></div>
+                                    <div class="card-body">
+                                        <img class="img rounded" src="~/Content/imges/book1.jpg" class="img-fluid rounded" style="width:100%;height:200px !important" s />
+                                    </div>
+                                    <a href="https://www.barnesandnoble.com/h/in-store-pickup#">  <div class="panel-footer">Buy 50 mobiles and get a gift card</div></a>
+                                </div>
+                            </div>
+                            <div class="col-sm-4">
+                                <div class=" img rounded  fa-panel panel-primary">
+                                    <div class="panel-heading"><b>MORNING DAYS</b></div>
+                                    <div class="card-body">
+                                        <img class="img rounded" src="~/Content/imges/1_42ebJizcUtZBNIZPmmMZ5Q.jpg" style="width:100%" height="200" />
+                                    </div>
+                                    <a href="https://www.amazon.in/My-Morning-Routine-Successful-Inspired/dp/0735220271"> <div class="panel-footer">Buy 50 mobiles and get a gift card</div></a>
+                                </div>
+                            </div>
+                            <div class="col-sm-4">
+                                <div class=" img fa-panel panel-primary">
+                                    <div class="panel-heading"><b>JOURNING LIFE</b></div>
+                                    <div class="card-body">
+                                        <img class="img rounded" src="~/Content/imges/images.jpg" style="width:100%" height="200    " />
+                                    </div>
+                                    <a href="https://www.amazon.in/JOURNEY-LIFE-journey-destination-exploration/dp/1648052908">  <div class="panel-footer">Buy 50 mobiles and get a gift card</div></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--start about us-->
+            <div id="about"  class="mx-5 row aboutus " style="min-height: 750px; ">
+                <div class="col-sm-12">
+                    <div class="row bg-light py-3" style="min-height: 50px;  "><h3 style="text-align:center;"><b style="border-bottom:2px solid black">About</b> <font color="red">Us..<i class="fa-solid fa-house"></i></font></h3></div>
+
+                </div>
+
+                <div class="col-sm-12">
+
+                    <div class="row a1 bg-light" style="min-height:300px;">
+                        <div class="col-sm-3  py-4">
+                            <div class="card mt-4 c" style="width: 18rem;">
+                                <div class="card-body c">
+                                    <h5 class="card-title"></h5>
+                                    <p class="card-text">
+                                        <h2>Our Philosophy</h2>
+                                        We believe in creating stylish website and inspiring the person.
+                                        Our commitment to ethical sourcing , eco-friendly materials.
+                                    </p>
+                                </div>
+                                <center>  <img src="~/Content/imges/philosophy.jpg" style="height:150px; width:200Px;"  class=" mb-2 rounded"/></center>
+
+                            </div>
+                        </div>
+
+                        <div class="col-sm-3 py-4">
+
+
+                            <div class="card mt-4 c" style="width: 18rem;">
+
+                                <div class="card-body">
+                                    <h5 class="card-title"></h5>
+                                    <p class="card-text"><h3>Our Mission</h3>
+                                    <p>Our mission is  to provide trusted,
+                                    supportive and quality development services to the learners,
+                                    </p>
+
+                                </div>
+                                <center> <img src="~/Content/imges/ourmission.jpg" style="height:150px; width:200px;" class=" mb-2 rounded" /></center>
+                            </div>
+                        </div>
+                        <div class="col-sm-3 py-4">
+
+                            <div class="card mt-4 c" style="width: 18rem;">
+
+                                <div class="card-body ">
+                                    <h5 class="card-title"></h5>
+                                    <p class="card-text">
+                                        <h3> Vission</h3>
+                                        Our vision is to deliver the most innovative end user experiance on any device and on all major platforms
+
+
+
+                                    </p>
+                                </div>
+                                <center> <img src="~/Content/imges/vission.jpg" style="height:150px; width:200px;" class=" mb-2 rounded" /></center>
+                            </div>
+
+                        </div>
+                        <div class="col-sm-3 py-4">
+                            <div class="card mt-4 c" style="width: 18rem;">
+                                <div class="card-body">
+                                    <h5 class="card-title"></h5>
+                                    <p class="card-text">
+                                        <h4>Key of success</h4>
+                                        LMS is most helpful for  the interested person who want to get more knowledge.
+                                        Education is the key to success.
+
+                                    </p>
+
+                                </div>
+                                <center> <img src="~/Content/imges/success.jpg" style="height:150px; width:200px;" class=" mb-2 rounded" /></center>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-sm-12 bg-body-tertiar">
+                    <div class="row">
+                        <div class="col-sm-6 py-3 bg-light">
+                            <h3 class="text-center">"Reach your peak will help you get there"</h3>
+                            <p class="mx-5 fs-5" style="text-align:justify;">
+                                About Us
+                                Welcome to our online library managemet system!
+                                we believe in the power of education to transform lives.
+                                Our mission is to provide a modern library management system that enables easy management of books, users, and library transactions, seamless, accessible, and user-friendly platform for managing library resources, fostering learning,
+                                and ensuring efficient library administration. We are committed to bridging the gap between traditional libraries and modern technology,
+                                smaking it easier for users to access a wealth of knowledge at their fingertips.
+
+                            </p>
+
+                        </div>
+                        <div class="col-sm-6 bg-light">
+                            <img src="~/Content/imges/slideimg5.jpg" class="mx-5 rounded" width="80%" max-height="100" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--end about us-->
+            <div class="row faqs  my-2  mx-5" style="min-height: 250px;" id="faqs">
+                <div class="text-center fs-3  " style=" background: #edf0ee">
+                    <p class="fs-2 "> <b class="text-primary" style="border-bottom: 2px solid black; ">FAQs..<i class=" text-danger fa-solid fa-person-circle-question txt-color2"></i></b></p>
+                    Frequently Asked Question..?
+                </div>
+
+                <div class="col-sm-1"></div>
+                <div class="col-sm-10 ">
+                    <div class="row ">
+                        <div class="col-sm-7">
+                            <div class="row shadow bg-body-tertiar py-2 my-4 fs-5 ">
+                                <div class="col-sm-11">
+
+                                    <details>
+                                        <summary>   <b class="b">Where is a libary Located</b></summary>
+                                        <p>
+                                            -Main Library, Block 13<br />
+                                            - Mini Library, an extension of the Library, is located in Emiet Hostel.
+                                        </p>
+                                    </details>
+                                </div>
+                                <div class="col-sm-1"><b>+</b></div>
+                            </div>
+                            <div class="row shadow bg-body-tertiar py-2 my-4 fs-5 ">
+                                <div class="col-sm-11">
+                                    <details>
+                                        <summary>   <b class="b">What are the library hours? </b></summary>
+                                        <p>
+                                            Find the Library hours here. This is subject to change based on the severity of the pandemic prevalent at any given time and the Institute Regulations in force from time to time.
+                                        </p>
+                                    </details>
+                                </div>
+                                <div class="col-sm-1"><b>+</b></div>
+                            </div>
+                            <div class="row shadow bg-body-tertiar py-2 fs-5 my-4 ">
+                                <div class="col-sm-11">
+                                    <details>
+                                        <summary>   <b class="b"> Can I bring my personal books/notbook to the library </b></summary>
+                                        <p>
+                                            Yes, you may bring your personal books/notebooks to the Library under your care.
+                                        </p>
+                                    </details>
+                                </div>
+                                <div class="col-sm-1"><b>+</b></div>
+                            </div>
+                            <div class="row shadow bg-body-tertiar py-2 fs-5 my-4">
+                                <div class="col-sm-11">
+                                    <details>
+                                        <summary>   <b class="b"> Are food and beverage allowed in the library</b></summary>
+                                        <p>
+                                            <ul>
+                                                <li>
+                                                    Outside food and beverages are allowed inside the Library. You may carry your water bottle.
+                                                </li>
+                                                <li>
+                                                    Library provides hot water and green tea bags for the users. One must carry their mug for prevailing this service.
+                                                </li>
+                                            </ul>
+                                        </p>
+                                    </details>
+
+                                </div>
+                                <div class="col-sm-1"><b>+</b></div>
+                            </div>
+                            <div class="row shadow bg-body-tertiar py-2 fs-5 my-4">
+                                <div class="col-sm-11">
+                                    <details>
+                                        <summary>   <b class="b">Can mobile phones used in library?</b></summary>
+                                        <p>
+                                            The audible use of mobile phones in the library premises is highly discouraged.
+                                        </p>
+                                    </details>
+
+                                </div>
+                                <div class="col-sm-1"><b>+</b></div>
+                            </div>
+                            <div class="row shadow bg-body-tertiar py-2 fs-5 my-4 ">
+                                <div class="col-sm-11">
+                                    <details>
+                                        <summary>   <b class="b">	Does the library provide any orientation program to the fresher? </b></summary>
+                                        <p>
+                                            Yes, the Library at the Institute offers an orientation program to the students and others at the beginning of every academic year and also on demand from a group of students. Write to librarian@iitgn.ac.in for more details.
+                                        </p>
+                                    </details>
+                                </div>
+                                <div class="col-sm-1"><b>+</b></div>
+                            </div>
+                            <div class="row shadow bg-body-tertiar py-2 fs-5 my-4 ">
+                                <div class="col-sm-11">
+                                    <details>
+                                        <summary>
+                                            <b>
+                                                Are there any group study areas in the library?
+                                            </b>
+                                        </summary>
+                                        <p>Yes. Refer to here.</p>
+                                    </details>
+                                </div>
+                                <div class="col-sm-1"><b>+</b></div>
+                            </div>
+                        </div>
+                        <div class="col-sm-1"></div>
+                        <div class="col-sm-4 p-4 mt-3 rounded" style="background: #cfe2ff; max-height: 250px">
+                            <h2>Have A Question</h2>
+                            <p>Your one stop solution efforties web design Explor pre-mode templets</p>
+
+                            <p>Blocks and more for a sleek websites customize easily, weather</p>
+                            <div class="btn  bg-mycolor3 text-light">Contact Us</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-1"></div>
+            </div>
+            <div class="row contactus   mx-5  bg-body-tertiary" id="contactus">
+                <div class="col-sm-12 ">
+                    <div class="text-center fs-2 " style="height:50px;">
+                        <b class="text-primary" style="border-bottom:2px solid black">Contact</b>  <b class="text-danger">Us..<i class="fa-solid fa-location-dot txt-color2"></i> </b>
+                    </div>
+                </div>
+                <div class="col-sm-12 py-3 mb-3">
+                    <div class="row p3 px-5">
+                        <div class="col-sm-7 px-5">
+                            <h2>Get In Touch</h2>
+                            <p>It is a long established fact that a reader will be distracted by the readable content of the page</p>
+                            <form method="post" action="/Home/addContact">
+                                <div class="row">
+
+                                    <div class="col-sm-6 ">
+                                        <input type="text" name="fname" class="form-control " placeholder="Full Name" required />
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <input type="text" name="lname" class="form-control  " placeholder="Last Name" required />
+                                    </div>
+                                </div><br />
+                                <div class="row">
+                                    <div class="col-sm-6">
+                                        <input type="text" name="email" class="form-control  " placeholder="Your Email" required />
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <input type="number" name="num" class="form-control  " placeholder="Phone" />
+                                    </div>
+                                </div><br />
+                                <div class="row">
+                                    <div class="col-sm-6 ">
+                                        <input type="text" name="subject" class="form-control  " placeholder="Subject" required />
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <select class="form-control " name="course" required>
+                                            <option>Select Courses</option>
+                                            @if (ViewBag.table1.Rows.Count > 0)
+                                            {
+                                                foreach (var row in ViewBag.table1.Rows)
+                                                {
+                                                    <option value="@row[0]">@row[1]</option>
+                                                }
+                                            }
+                                        </select>
+                                    </div>
+                                </div><br />
+                                <div class="row">
+                                    <div class="col-sm-12">
+                                        <textarea rows="4" name="message" style="border:none;width:100%;padding-left:15px" placeholder="message" required></textarea>
+                                    </div>
+
+                                </div>
+                                <div class="row">
+                                    <div class="col-sm-6     ">
+                                        <input type="submit" value="Send Message" class=" form-control btn btn-outline-success rounded " style="width:35%;height:100%;border-radius:8px !important" />
+                                    </div>
+
+                                </div>
+                            </form>
+                        </div>
+                        <div class="col-sm-5  rounded p-5" style="color: black; background: #cfe2ff">
+                            <h2 ">Contact Info</h2>
+                            <p style="color:black">Have any questions or need assistance? Our team is here to help. Contact us via email, phone, or by filling out the form below, and we’ll respond promptly. </p>
+                            <hr class="text-light" />
+                            <i class="text-danger fa-solid fa-location-dot"></i>&nbsp;&nbsp;&nbsp;123 , Gorakhpur<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FL-12345 India<br />
+                            <i class=" text-primary fa-solid fa-phone"></i> &nbsp; +(91) 63-067-61446<br />
+                            <i class="text-success fa-solid fa-envelope"></i>&nbsp; Info@library.com<br />
+                            <hr class="text-light" />
+                            <h3 class="text-success">Follow Us</h3>
+                            <div class="row">
+
+                                <div style="height: 50px; max-width: 50px; background: #ccd5f0;border-radius:50px"></div>
+                                &nbsp;
+                                <div style="height: 50px; max-width: 50px; background: #4cc2ff; border-radius: 50px"></div>   &nbsp;
+                                <div style="height: 50px; max-width: 50px; background: #5d6b99; border-radius: 50px"></div>
+                                &nbsp;
+                                <div style="height: 50px; max-width: 50px; background: #ff5ba3; border-radius: 50px"></div>
+
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="row ufooter p-5 " style="background: #cfe2ff;min-height:350px;">
+                <div class="col-sm-3">
+                    <h2>Library System</h2>                <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout the readable content of a page. </p>
+                    <b>Add:</b>70-80 Upper St Norwitch NR2<br />
+                    <b>Call:</b>  +01 123 5641 231
+                    <b>Email:</b>  info@edublink.com
+                </div>
+                <div class="col-sm-5">
+                    <div class="row">
+                        <div class="col-sm-6" style="line-height:30px">
+                            <h2 class="py-3">Online Platform</h2>
+                            <a href="#about">About</a><br />
+                            <a href="#Title">Title</a><br />
+                         
+                           
+                           
+                            <a href="#">contact Us</a><br />
+                            <a href="#faqs">Faqs</a><br />
+                            <a href="/home/login">Login</a>
+                        </div>
+                        <div class="col-sm-6" style="line-height:30px">
+                            <h2 class="py-3">Links</h2><br />
+                            <a href="#contact">Contact Us</a><br />
+                           
+                            <a href="#Title">News & Articales</a><br />
+                            <a href="#faqs">FAQ's'</a><br />
+                            <a href="/home/signup">Sign Up/Registration</a><br />
+                           
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-4">
+                    <h2 class="py-3">Contact</h2>
+                    Enter your email address to register to our newsletter subscriptio<br />
+                                                                                      <div class="row">
+                                                                                          <div class="col-sm-6">
+                                                                                              <input type="text" placeholder="Your email" class="form-control" style="border:none;" />
+                                                                                          </div>
+                                                                                          <div class="col-sm-6">
+                                                                                              <a href="#contactus"> <div class="btn btn-success" style="height:100%;line-height:50px">Subscription &rarr;</div>
+                                                                                          </div></a>
+
+                                                                                      </div>
+                    <div class="col-sm-12">
+                        <a href="https://www.facebook.com/profile.php?id=100080904483609">
+                        <i class="fa-brands fa-facebook-f " style="color: #1b77f3;"></i></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                        <a href="https://x.com/rc7874324"> <i class="fa-brands fa-twitter " style="color: #1aa1f0;"></i></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                        <a href="linkedin.com/in/rajendrachauhan">
+                            <i class="fa-brands fa-linkedin-in " style="color: #1762ae;"></i>
+                        </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                            <a href="https://studio.youtube.com/channel/UC9SCESWju_ZLO-4V9ikGIYA/videos/upload?filter=%5B%5D&sort=%7B%22columnType%22%3A%22date%22%2C%22sortOrder%22%3A%22DESCENDING%22%7D"> <i class="fa-brands fa-youtube " style="color: #d81a1f;"></i></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                            <a href="https://www.instagram.com/rajendra_rc1912/"> <i class="fa-brands fa-instagram " style="color: #c990ba;"></i></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</div>
+
+                </div>
+            </div>
+            <div class="row bfooter  text-center text-light py-2 bg-dark" style="min-height:45px;">
+                <div class="col-sm-6">
+                    &copy;Developed By : Project Commitiee
+                </div>
+                <div class="col-sm-6">
+                    Rajendra Rampravesh Ravi Orabh
+                </div>
+            </div>
+        </div>
+    </body>
+    </html>
